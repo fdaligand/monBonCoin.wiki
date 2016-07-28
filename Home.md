@@ -1,0 +1,28 @@
+Welcome to the monBonCoin wiki!
+
+# Description
+Use this webExtension if you want to hide certain ad from your search. Instead of scrolling already viewed ads, focus your attention on new ad or in ad you really want to view. 
+
+
+# Usage 
+
+monBonCoin is a webExtension which add a button to the browser menu.
+Once user is on leboncoin.fr, if he click on monBonCoin button, a new button, called "hide" will be automatically added to each ad of the page . If user click on hide button, the associated ad will be hidden. 
+Hidden ads are saved and will be automatically deactivated on further web session.
+To disable monBonCoin, re-click on the button and hidden ads will reappear.
+
+# Current Version 
+
+
+# RoadMap
+
+## v1.0
+Better hiding of ads
+Use indexedDB to save information on each ad (instead localStorage)
+Inform user when price of hidden ads change
+Create a true logo 
+
+## v2.0 
+Send data from indexedDB to a personal server to backup data.
+Implement web worker and perform query on leboncoin during web surfing of webExtension user.
+
