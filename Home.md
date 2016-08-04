@@ -16,11 +16,15 @@ To disable monBonCoin, re-click on the button and hidden ads will reappear.
 
 # RoadMap
 
+## v0.2 
+Use indexedDB to save more datas on ad.
+Inform user when price of hidden ads change.
+Get an unique id by ad, even if it is updated.
+Create an "unhide" button 
+
 ## v1.0
-Better hiding of ads
-Use indexedDB to save information on each ad (instead localStorage)
-Inform user when price of hidden ads change
-Create a true logo 
+Create a true logo
+Package the webExtension  
 
 ## v2.0 
 Send data from indexedDB to a personal server to backup data.
