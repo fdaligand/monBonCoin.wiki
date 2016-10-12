@@ -1,8 +1,9 @@
 Welcome to the monBonCoin wiki!
 
 # Description
-Use this webExtension if you want to hide certain ad from your search. Instead of scrolling already viewed ads, focus your attention on new ad or in ad you really want to view. 
+Use this webExtension if you want to hide ad from your search result. Instead of scrolling already viewed ads, focus your attention on new ad or in ad you really want to view. 
 
+###Example 
 
 # Usage 
 
