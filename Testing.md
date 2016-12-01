@@ -10,9 +10,26 @@ Based on [this question](http://stackoverflow.com/questions/2869827/how-to-test-
 
 Need it to have the famous package manager **npm**
 
-### Sinon-chrome
+### [Sinon-chrome](https://www.npmjs.com/package/sinon-chrome)
+
+```shell
+npm install sinon-chrome --save-dev
+```
+
+![sinon-chrome_install](img/sinon-chrome_install.PNG)
+
+### [mocha](http://mochajs.org/) 
+>Mocha is a feature-rich JavaScript test framework running on Node.js and in the browser, making asynchronous testing simple and fun. Mocha tests run serially, allowing for flexible and accurate reporting, while mapping uncaught exceptions to the correct test cases. Hosted on GitHub.
 
 ```
-`npm install sinon-chrome --save-dev
+npm install --save-dev mocha
 ```
-![sinon-chrome_install](img/sinon-chrome_install.png)
+![mocha_install](img/mocha_install.PNG)
+
+## [Chai](http://chaijs.com/)
+>Chai is a BDD / TDD assertion library for node and the browser that can be delightfully paired with any javascript testing framework.
+
+```
+npm install mocha chai --save-dev
+```
+![chai_install](img/chai_install.PNG)
