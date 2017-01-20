@@ -21,7 +21,7 @@ chrome.browserAction.onClicked.addListener(parsePage);
 ```javascript
 chrome.tabs.sendMessage(tab.id,"button pressed");
 ```
-
+Sends a single message to the content script(s) in the specified tab.
 
 ## Content script 
 [Mozilla Doc](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Content_scripts)
