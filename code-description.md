@@ -15,7 +15,7 @@ chrome.browserAction.onClicked.addListener(parsePage);
 [browserAction.onClicked](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/browserAction/onClicked)
 >Call `parsePage` when user click on the monBonCoin button on the browser toolbar. 
 #### Hint 
-`browserAction.onClicked` send a `tab` object ( [tabs.Tab]() ) to the callback. This a
+`browserAction.onClicked` send a `tab` object ( [tabs.Tab](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/tabs/Tab) ) to the callback.
 
 **Extract from parsPage()**
 ```javascript
