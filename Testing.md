@@ -37,3 +37,12 @@ npm install --save-dev mocha
 npm install mocha chai --save-dev
 ```
 ![chai_install](img/chai_install.PNG)
+
+## Run test
+
+On root folder of the project, type command : 
+```shell
+npm test
+```
+
+And complete test suite of the application will be launched.
