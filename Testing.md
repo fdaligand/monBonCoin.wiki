@@ -32,6 +32,7 @@ npm install --save-dev mocha
 
 ##### [Chai](http://chaijs.com/)
 >Chai is a BDD / TDD assertion library for node and the browser that can be delightfully paired with any javascript testing framework.
+* [API Documentation](http://chaijs.com/api/)
 
 ```
 npm install mocha chai --save-dev
