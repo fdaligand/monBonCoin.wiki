@@ -1,6 +1,8 @@
 # Code description
 Define the main algo of the monBonCoin web extenstion
 
+***
+
 ## Background script
 
 From [Dev Mozilla](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Anatomy_of_a_WebExtension#Background_scripts) 
@@ -9,6 +11,8 @@ From [Dev Mozilla](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Ana
 Use in this webExtension to give access to Browser Action, as hide of add it authorized only if dedicated button in browser toolbar has been cliked.
 [Related Doc]()
 
+### BrowserAction implementation 
+**Deprecated since use of PageAction. Google doc says : Don't use browser actions for features that make sense for only a few pages. Use page actions instead.**
 ```javascript
 chrome.browserAction.onClicked.addListener(parsePage);
 ```
@@ -17,11 +21,21 @@ chrome.browserAction.onClicked.addListener(parsePage);
 #### Hint 
 `browserAction.onClicked` send a `tab` object ( [tabs.Tab](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/tabs/Tab) ) to the callback.
 
+### PageAction implementation
+* Documenation 
+    * [Chrome](https://developer.chrome.com/extensions/pageAction#method-show)
+    * [Mozilla](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/manifest.json/page_action)
+
+The implementation of pageAction is as explain in documentation.
+
+### Messaging to content script
 **Extract from parsPage()**
 ```javascript
 chrome.tabs.sendMessage(tab.id,"button pressed");
 ```
 Sends a single message to the content script(s) in the specified tab.
+
+***
 
 ## Content script 
 [Mozilla Doc](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Content_scripts)
