@@ -26,7 +26,7 @@ chrome.browserAction.onClicked.addListener(parsePage);
     * [Chrome](https://developer.chrome.com/extensions/pageAction#method-show)
     * [Mozilla](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/manifest.json/page_action)
 
-The implementation of pageAction is as explain in documentation.
+The implementation of pageAction is as explain in documentation. Nevertheless, one point not clearly mentionned in the documentation is that, if you want to use `PageStateMatcher`, you need to add permission for `declarativeContent` in the `manifest.json`
 
 ### Messaging to content script
 **Extract from parsPage()**
