@@ -25,9 +25,39 @@ chrome.browserAction.onClicked.addListener(parsePage);
 * Documenation 
     * [Chrome](https://developer.chrome.com/extensions/pageAction#method-show)
     * [Mozilla](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/manifest.json/page_action)
-
+#### Chrome way 
 The implementation of pageAction is as explain in documentation. Nevertheless, one point not clearly mentionned in the documentation is that, if you want to use `PageStateMatcher`, you need to add permission for `declarativeContent` in the `manifest.json`
+```javascript
+// When the extension is installed or upgraded ...
+chrome.runtime.onInstalled.addListener(function() {
+  // Replace all rules ...
+  chrome.declarativeContent.onPageChanged.removeRules(undefined, function() {
+    // With a new rule ...
+    chrome.declarativeContent.onPageChanged.addRules([
+      {
+        // That fires when a page's URL contains a 'g' ...
+        conditions: [
+          new chrome.declarativeContent.PageStateMatcher({
+            pageUrl: { urlContains: 'leboncoin' },
+          })
+        ],
+        // And shows the extension's page action.
+        actions: [ new chrome.declarativeContent.ShowPageAction() ]
+      }
+    ]);
+  });
+});
+```
+#### Mozilla way 
+```javascript
+chrome.tabs.onUpdated.addListener((tabId, changeInfo, tab) => {
+    if (tab.url.match(/.*.leboncoin.fr.*/))
+    {
+        chrome.pageAction.show(tab.id);
+    }
+});
 
+```
 ### Messaging to content script
 **Extract from parsPage()**
 ```javascript
