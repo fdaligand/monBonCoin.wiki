@@ -55,3 +55,4 @@ npm test
 ## Run test with web-ext 
 Following [this page](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Getting_started_with_web-ext), mozilla core developer are working on a tool to facilitate the build, test and release of web extension. Investigation should be done on this tool.
 And complete test suite of the application will be launched.
+This [issue](https://github.com/mozilla/web-ext/issues/497) is particularly helpful to understand unit test with web-extension 
