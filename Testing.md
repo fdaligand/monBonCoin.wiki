@@ -14,12 +14,14 @@ Need it to have the famous package manager **npm**
 To install all dependencies before launching test, just run `npm install`. Npm will automatically check the dependencies of the application and install it for you.
 
 ### [Sinon-chrome](https://www.npmjs.com/package/sinon-chrome)
-
+> Mocks for `chrome.*` extensions api via [sinon stubs](http://sinonjs.org/releases/v2.1.0/stubs/).
 ```shell
 npm install sinon-chrome --save-dev
 ```
-
 ![sinon-chrome_install](img/sinon-chrome_install.PNG)
+
+#### Documentation 
+* Useful [link](http://legacy.sinonjs.org/docs/) to `calledOnce`, `calledTwice` and so on 
 
 ### [mocha](http://mochajs.org/) 
 >Mocha is a feature-rich JavaScript test framework running on Node.js and in the browser, making asynchronous testing simple and fun. Mocha tests run serially, allowing for flexible and accurate reporting, while mapping uncaught exceptions to the correct test cases. Hosted on GitHub.
