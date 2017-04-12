@@ -46,7 +46,8 @@ npm install sinon-chrome --save-dev
 * Useful [link](http://legacy.sinonjs.org/docs/) to `calledOnce`, `calledTwice` and so on 
 
 ## Run test
-Test script is set-up in `package.json` file 
+Test script is set-up in `package.json` file.
+By default, **mocha** looks for the glob `./test/*.js` and `./test/*.coffee`, so you may want to put your tests in `test/` folder.
 ```
   "scripts": {
     "test": "mocha"
