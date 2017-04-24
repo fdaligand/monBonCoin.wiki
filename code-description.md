@@ -70,6 +70,10 @@ Sends a single message to the content script(s) in the specified tab.
 ## Content script 
 [Mozilla Doc](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Content_scripts)
 
+#### `injectHideActionScript`
+
+
+
 ### Tips and Tricks 
 
 * [inject scripts programmatically](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/tabs/executeScript)
